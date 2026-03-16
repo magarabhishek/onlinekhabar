@@ -1,0 +1,48 @@
+:root{
+    background:rgb(100, 200, 250) ;
+}
+body{
+    background: rgb(100, 200, 250);
+}
+.header{
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    justify-content: space-around;
+    background: #C0055D;
+    padding: 2rem;
+    margin: 1rem;
+}
+.header-left{
+    background-color: rgb(203, 28, 52);
+}
+.header-right{
+    background-color: blueviolet;
+}
+.list{
+    display:flex;
+    flex-direction: row;
+    gap:20px;
+    justify-content: space-around;
+    background: navy;
+    padding: 2rem;
+    margin-top: 1rem;
+
+}
+li a{
+    text-decoration: none;
+    color: white;
+}
+.subheader{
+    display: flex;
+    align-items: center;
+    justify-content:  space-around;
+}
+.rightbuttons{
+    background-color:blueviolet;
+    padding: 20px;
+
+}
+.navlinks{
+    width: 80% ;
+}
